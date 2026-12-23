@@ -21,11 +21,11 @@
     "mcp-cli": {
       "flake": false,
       "locked": {
-        "lastModified": 1785482795,
-        "narHash": "sha256-IZ9SX1iUWYv8mUufYVWiEOvVC55peViCnGTcdqpCMBs=",
+        "lastModified": 1797995894,
+        "narHash": "sha256-aceKcDnpDrWkGZpX5Og1zoFONjwkNpgfnyC3yYanpGI=",
         "ref": "main",
-        "rev": "81e55235df7d7335d4dc7bd1095131246d157a2a",
-        "revCount": 52,
+        "rev": "453c6468fa00c84423bf1697a4d4a67cda7a6256",
+        "revCount": 65,
         "type": "git",
         "url": "https://github.com/harryaskham/mcp-cli"
       },
